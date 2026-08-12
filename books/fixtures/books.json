@@ -1,0 +1,134 @@
+[
+  {
+    "model": "books.book",
+    "pk": 1,
+    "fields": {
+      "title": "Learning Python",
+      "author": "Mark Lutz",
+      "category": "Programming",
+      "price": "64.99",
+      "published_date": "2013-06-12"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 2,
+    "fields": {
+      "title": "Fluent Python",
+      "author": "Luciano Ramalho",
+      "category": "Programming",
+      "price": "54.50",
+      "published_date": "2015-08-20"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 3,
+    "fields": {
+      "title": "Python Cookbook",
+      "author": "David Beazley",
+      "category": "Programming",
+      "price": "49.99",
+      "published_date": "2013-05-10"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 4,
+    "fields": {
+      "title": "Automate the Boring Stuff with Python",
+      "author": "Al Sweigart",
+      "category": "Programming",
+      "price": "29.99",
+      "published_date": "2015-04-14"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 5,
+    "fields": {
+      "title": "Effective Java",
+      "author": "Joshua Bloch",
+      "category": "Programming",
+      "price": "45.00",
+      "published_date": "2017-12-27"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 6,
+    "fields": {
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Software Engineering",
+      "price": "38.50",
+      "published_date": "2008-08-01"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 7,
+    "fields": {
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen",
+      "category": "Computer Science",
+      "price": "89.99",
+      "published_date": "2009-07-31"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 8,
+    "fields": {
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt",
+      "category": "Software Engineering",
+      "price": "42.00",
+      "published_date": "1999-10-30"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 9,
+    "fields": {
+      "title": "Python Tricks",
+      "author": "Dan Bader",
+      "category": "Programming",
+      "price": "24.99",
+      "published_date": "2017-09-01"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 10,
+    "fields": {
+      "title": "Programming Pearls",
+      "author": "Jon Bentley",
+      "category": "Computer Science",
+      "price": "34.00",
+      "published_date": "1999-10-01"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 11,
+    "fields": {
+      "title": "Deep Learning",
+      "author": "Ian Goodfellow",
+      "category": "Machine Learning",
+      "price": "72.00",
+      "published_date": "2016-11-18"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 12,
+    "fields": {
+      "title": "Think Python",
+      "author": "Allen B. Downey",
+      "category": "Programming",
+      "price": "19.95",
+      "published_date": "2015-01-01"
+    }
+  }
+]
